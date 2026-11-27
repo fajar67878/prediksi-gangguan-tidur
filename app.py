@@ -265,7 +265,7 @@ with left_col:
     stress_level = st.slider(" Tingkat Stres Harian (Skala 1–10)", 1, 10, 5)
 
     st.markdown("<br>", unsafe_allow_html=True)
-    st.button(...) (" Jalankan Analisis Prediksi", use_container_width=True)
+    if st.button("🚀 Jalankan Analisis Prediksi", use_container_width=True):
     st.markdown('</div>', unsafe_allow_html=True)
 
 with right_col:
